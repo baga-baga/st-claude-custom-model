@@ -1,0 +1,13 @@
+{
+    "display_name": "Claude 自定义模型名",
+    "loading_order": 100,
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "css": "style.css",
+    "author": "baga-baga",
+    "version": "1.0.0",
+    "homePage": "https://github.com/baga-baga/st-claude-custom-model",
+    "auto_update": false,
+    "minimum_client_version": "1.13.0"
+}

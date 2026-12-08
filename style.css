@@ -1,0 +1,84 @@
+.ccm-block {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-top: 8px;
+}
+
+.ccm-title small {
+    opacity: 0.7;
+    margin-left: 4px;
+}
+
+.ccm-row {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.ccm-row .text_pole {
+    flex: 1;
+    min-width: 0;
+    margin: 0;
+}
+
+.ccm-row .menu_button {
+    margin: 0;
+    white-space: nowrap;
+}
+
+.ccm-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.ccm-list[hidden] {
+    display: none;
+}
+
+.ccm-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    max-width: 100%;
+    padding: 3px 10px;
+    border: 1px solid var(--SmartThemeBorderColor);
+    border-radius: 999px;
+    font-size: 0.9em;
+}
+
+.ccm-chip--active {
+    border-color: var(--SmartThemeQuoteColor);
+    font-weight: bold;
+}
+
+.ccm-chip-name {
+    cursor: pointer;
+    word-break: break-all;
+}
+
+.ccm-chip-remove {
+    cursor: pointer;
+    padding: 2px 0 2px 4px;
+    opacity: 0.6;
+}
+
+.ccm-chip-remove:hover {
+    opacity: 1;
+}
+
+.ccm-compat summary {
+    cursor: pointer;
+    opacity: 0.85;
+}
+
+.ccm-compat .checkbox_label {
+    margin-top: 6px;
+}
+
+.ccm-compat small {
+    display: block;
+    margin: 2px 0 4px 1.6em;
+    opacity: 0.7;
+}
